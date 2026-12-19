@@ -1,0 +1,7 @@
+WBU Pocket / 武商一卡通 · 轻版
+Copyright 2026 WBU Pocket contributors
+
+This app includes ZXing Core 3.5.4, distributed under Apache License 2.0.
+Copyright 2007 ZXing authors. https://github.com/zxing/zxing
+See Apache-2.0.txt in this directory.
+The school portal, Ujing website and their content remain the property of their respective owners. This independent app does not bundle the websites or represent the university or Ujing.

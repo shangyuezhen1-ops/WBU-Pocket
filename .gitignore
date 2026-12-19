@@ -1,0 +1,56 @@
+# Generated output, downloaded dependencies and local IDE state
+/build/
+/dist/
+.gradle/
+.idea/
+.vscode/
+*.iml
+local.properties
+*.class
+*.dex
+*.jar
+*.apk
+*.aab
+*.apks
+*.idsig
+*.zip
+*.7z
+*.log
+*.hprof
+*.dmp
+.DS_Store
+Thumbs.db
+
+# Credentials and local configuration
+.env
+.env.*
+/signing/
+keystore.properties
+*.jks
+*.p12
+*.pfx
+*.keystore
+*.dpapi
+*.key
+*.pem
+*.kdbx
+
+# Device stickers, screenshots, recordings, web session data
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp
+*.gif
+*.mp4
+*.har
+*.pcap*
+*.sqlite*
+*.db
+cookies*.txt
+cookies*.json
+
+# Only these reviewed screenshots appear in README
+!/docs/screenshots/home.png
+!/docs/screenshots/hall.png
+!/docs/screenshots/login.png

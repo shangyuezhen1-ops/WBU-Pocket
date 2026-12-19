@@ -1,0 +1,179 @@
+/* Styles are local to the selected portal views. Never restyle forms on third-party sites. */
+html[data-wp-screen] {
+  --wp-bg: #f3f6fc;
+  --wp-ink: #142947;
+  --wp-brand: #255fe6;
+  --wp-inset: clamp(12px, 4vw, 22px);
+  --wp-elevation: 0 4px 13px #20467707, 0 1px 3px #20467705;
+}
+html[data-wp-screen] body, html[data-wp-screen] #app {
+  background-color: var(--wp-bg) !important;
+  font-family: -apple-system, "PingFang SC","Noto Sans CJK SC",sans-serif;
+}
+html[data-wp-screen] #home, html[data-wp-screen] #halls {
+  background: var(--wp-bg) !important; color:var(--wp-ink);
+  box-sizing:border-box; min-height:100%; padding-bottom:82px !important;
+  max-width:760px; margin:0 auto;
+}
+#app #home, #app #halls {padding-top:0 !important}
+#home > .fixed-head {position:relative !important; top:auto !important; margin:10px var(--wp-inset) 0 !important;
+  left:auto !important; width:auto !important; max-width:none; height:auto !important; z-index:1 !important}
+#home .fixed-head .search-bar:not([data-wp-banner]) {
+  position:relative !important; left:auto !important; top:auto !important; width:100% !important;
+  box-sizing:border-box; border-radius:21px 21px 0 0;
+}
+#home .fixed-head .search-bar[data-wp-banner] {
+  width:100% !important; position:relative !important; top:auto !important; left:auto !important; box-sizing:border-box;
+  background:var(--wp-campus) right bottom / auto 100% no-repeat, #e2f1ff !important;
+  height:clamp(120px,32vw,158px) !important;
+  display:flex !important; justify-content:flex-start !important; align-items:flex-end !important;
+  padding:0 0 8px 14px !important; gap:2px;
+  border-radius:21px 21px 0 0; overflow:hidden; text-align:left;
+}
+#home .search-bar[data-wp-banner]::before, #home .search-bar[data-wp-banner]::after {
+  position:absolute; left:19px; color:#193961; line-height:1.3; white-space:pre; pointer-events:none
+}
+#home .search-bar[data-wp-banner]::before {content:attr(data-wp-greeting); font-size:clamp(23px,6.5vw,30px); font-weight:750; top:14%; letter-spacing:.035em}
+#home .search-bar[data-wp-banner]::after {content:attr(data-wp-date);font-size:13px; top:44%; font-weight:500; color:#385879}
+#home .search-bar[data-wp-banner] > div {display:flex;align-items:center;justify-content:center;min-height:38px;
+  padding:0 5px;box-sizing:border-box;width:auto !important; border-radius:12px}
+#home .search-bar[data-wp-banner] > div:active {background:#ffffff9e}
+#home .search-bar[data-wp-banner] > div > .text-center {display:none}
+#home .search-bar[data-wp-banner] > div > .text-white {font-size:11px !important;font-weight:500;line-height:24px;
+  padding:0 9px !important; border-radius:13px; background:#ffffffbf; color:#234d79 !important;white-space:nowrap}
+#home > .van-pull-refresh {margin:0 !important; padding:0 !important; height:auto !important; overflow:hidden !important}
+#home .van-pull-refresh__track > .margin-bottom-x {margin:0 !important; padding:0 var(--wp-inset) !important}
+#home .van-pull-refresh__track > .margin-bottom-x > div {padding:0 !important; margin:0 !important}
+#home .x-van-grid {background:white !important; border-radius:0 0 21px 21px; padding:12px 4px 10px !important;
+  box-shadow:var(--wp-elevation); margin:0 !important; box-sizing:border-box; overflow:hidden}
+#home .x-van-grid .van-grid-item__content {padding:0 !important; background:transparent !important}
+#home .x-van-grid .van-grid-item__content > .text-center {width:100% !important; color:#263e5e !important; padding:2px 0 0 !important;
+  font-size:12px !important; line-height:19px !important; font-weight:500}
+#home .x-van-grid .van-grid-item__icon-wrapper {height:30px !important; width:32px !important}
+#home .x-van-grid .text-ellipsis, #home .recommends .text-ellipsis, #halls .recommends .text-ellipsis {
+  max-width:100% !important;width:auto !important; white-space:normal !important; overflow:visible !important; word-break:normal;
+}
+#home #finance .card-infos:not(:empty) {margin:14px 0 0 !important; border-radius:18px;box-shadow:var(--wp-elevation)}
+#home #finance .card-infos:empty {min-height:0 !important; margin:0 !important; padding:0 !important}
+#home #finance .card-infos:empty::after {display:none}
+#home .recommends, #halls .recommends {
+  background:#fff !important; border-radius:18px !important; box-shadow:var(--wp-elevation) !important;
+  overflow:visible !important; padding:7px 0 !important; margin-top:12px !important;
+}
+#home .recommends .van-grid-item, #halls .recommends .van-grid-item {min-width:0 !important; box-sizing:border-box}
+#home .recommends .van-grid-item__content, #halls .recommends .van-grid-item__content {
+  padding:7px 1px !important; min-height:65px; gap:5px; background:transparent !important;
+  box-sizing:border-box !important; justify-content:center !important; align-items:center !important;
+}
+#home .recommends .van-grid-item__content > .text-center, #halls .recommends .van-grid-item__content > .text-center {
+  font-size:12px !important; font-weight:500; letter-spacing:0; color:#1d3658 !important;
+  line-height:18px !important; width:100% !important; padding:0 !important; margin:0 !important
+}
+#home [data-wp-icon] .van-grid-item__icon-wrapper, #halls [data-wp-icon] .van-grid-item__icon-wrapper,
+.my-tabbar [data-wp-icon] .van-tabbar-item__icon {
+  display:flex; justify-content:center; align-items:center; position:relative;
+  background-image:var(--wp-img) !important; background-size:24px 24px !important;
+  background-repeat:no-repeat !important; background-position:center !important;
+}
+#home [data-wp-icon] .van-grid-item__icon-wrapper > .van-image,
+#home [data-wp-icon] .van-grid-item__icon-wrapper > .grid-icon-box,
+#halls [data-wp-icon] .van-grid-item__icon-wrapper > .grid-icon-box,
+.my-tabbar [data-wp-icon] .van-tabbar-item__icon > .tab-bar-icon {opacity:0 !important}
+#home .recommends [data-wp-icon] .van-grid-item__icon-wrapper, #halls .recommends [data-wp-icon] .van-grid-item__icon-wrapper {
+  width:36px !important;height:36px !important; border-radius:13px; background-color:#edf4ff; background-size:22px 22px !important
+}
+#home .recommends [data-wp-icon="wifi"] .van-grid-item__icon-wrapper {background-color:#f4eeff}
+#home .recommends [data-wp-icon="drop"] .van-grid-item__icon-wrapper {background-color:#e6f9f9}
+#home .recommends [data-wp-icon="power"] .van-grid-item__icon-wrapper {background-color:#fff5dc}
+#home .recommends .van-grid[data-wp-layout]{
+  width:100% !important; padding:0 !important; margin:0 !important;
+  display:grid !important; grid-template-columns:repeat(12,minmax(0,1fr)); gap:10px;
+}
+#home .recommends .van-grid[data-wp-layout] > .van-grid-item {
+  grid-column:span 3; width:auto !important; margin:0 !important; padding:0 !important;
+  border-radius:16px; background:white; box-shadow:var(--wp-elevation);
+  position:relative; order:20; height:100%;
+}
+#home .recommends .van-grid[data-wp-layout]::before,
+#home .recommends .van-grid[data-wp-layout="devices"]::after {
+  grid-column:1/-1; align-self:center; text-align:left; display:block; position:static;
+  transform:none; width:auto; height:auto; font-size:17px; font-weight:bold; line-height:25px;
+  color:var(--wp-ink); margin:17px 0 0 2px; border:none; letter-spacing:.02em;
+}
+#home .recommends .van-grid[data-wp-layout="devices"]::before {content:"常用设备"; order:0}
+#home .recommends .van-grid[data-wp-layout="devices"]::after {content:"生活缴费"; order:10; margin-top:7px}
+#home .recommends .van-grid[data-wp-layout="other"]::before {content:"马影河校区"; order:0}
+#home .recommends[data-wp-group] {background:none !important;box-shadow:none !important;padding:0 !important; margin:0 !important}
+#home .recommends .van-grid[data-wp-layout="devices"] > .van-grid-item[data-wp-device] {grid-column:span 4; order:var(--wp-rank); border-radius:18px}
+#home .recommends [data-wp-layout="devices"] > [data-wp-device] .van-grid-item__content {
+  min-height:95px; padding:9px 2px 11px !important;gap:6px;
+}
+#home .recommends [data-wp-layout="devices"] > [data-wp-device] .van-grid-item__content > .text-center {
+  font-size:14px !important; line-height:20px !important; font-weight:600;
+}
+#home .recommends [data-wp-layout="devices"] > [data-wp-device] .van-grid-item__icon-wrapper,
+#halls .recommends [data-wp-device] .van-grid-item__icon-wrapper {
+  width:50px !important;height:50px !important;background-color:transparent;
+  background-size:contain !important
+}
+#home .recommends [data-wp-layout="other"] > .van-grid-item .text-center {font-size:11px !important}
+#home .van-grid-item, #halls .van-grid-item {transition:transform .15s,opacity .15s; -webkit-tap-highlight-color:transparent}
+#home .van-grid-item:active, #halls .van-grid-item:active {transform:scale(.96); opacity:.77}
+#halls .van-nav-bar, #halls .van-nav-bar__content {background:transparent !important}
+#halls .van-sticky .van-nav-bar {background:#f3f6fc !important}
+/* Collapse the empty Vant placeholder only while all three slots are empty. */
+#halls .van-sticky .van-nav-bar__content:has(> .van-nav-bar__title:empty):has(> .van-nav-bar__left > span:only-child:empty):has(> .van-nav-bar__right > span:only-child:empty) {height:0 !important}
+#halls .van-nav-bar__title,#halls .van-nav-bar__left {color:var(--wp-ink) !important; font-weight:700}
+#halls .recommends {margin:0 var(--wp-inset) 14px !important; padding:8px 2px !important}
+#halls .recommends .van-grid-item__content {min-height:84px !important}
+#halls .recommends .van-grid[data-wp-layout] {display:grid !important;grid-template-columns:repeat(5,minmax(0,1fr))}
+#halls .recommends .van-grid[data-wp-layout="services"] {grid-template-columns:repeat(3,minmax(0,1fr))}
+#halls .recommends [data-wp-layout="services"] .van-grid-item__content {gap:7px;min-height:90px !important}
+#halls .recommends [data-wp-layout="services"] [data-wp-icon]:not([data-wp-device]) .van-grid-item__icon-wrapper {margin:7px auto}
+#halls .recommends [data-wp-layout="services"] .van-grid-item__content > .text-center {font-size:13px !important}
+#halls .recommends [data-wp-layout="services"] > [data-wp-device] {order:var(--wp-rank)}
+#halls .recommends [data-wp-layout="services"] > :not([data-wp-device]) {order:10}
+#app .my-tabbar {background:#fff !important; box-shadow:0 -3px 22px #1f408110; border-radius:21px 21px 0 0;
+  height:62px !important; padding:2px 0 3px !important; box-sizing:border-box}
+#app .my-tabbar::after {display:none}
+#app .my-tabbar .van-tabbar-item {color:#667892 !important; font-weight:500;font-size:12px !important; background:transparent !important}
+#app .my-tabbar .van-tabbar-item--active {color:var(--wp-brand) !important; font-weight:700}
+#app .my-tabbar [data-wp-icon] .van-tabbar-item__icon {width:46px; height:29px; margin:0 0 2px !important; border-radius:16px}
+#app .my-tabbar .van-tabbar-item--active[data-wp-icon] .van-tabbar-item__icon {background-color:#e8f0ff}
+
+/* Only presentation on the school's existing sign-in view. No changes to the form structure. */
+#app .login-page {background:linear-gradient(178deg,#e3f1ff,#f8faff 52%,#f4f7fd) !important}
+#app .login-page .login-background {opacity:0 !important}
+#app .login-page .login-cms {background:transparent !important}
+#app .login-page .logo-box {margin:0 auto 20px !important; width:calc(100% - 40px) !important;
+  max-width:460px; height:clamp(118px,23vh,184px) !important; border-radius:23px;
+  background:var(--wp-campus) center / cover no-repeat !important; padding:0 !important; overflow:hidden}
+#app .login-page .title-box {text-align:center; color:var(--wp-ink); font-size:22px !important;
+  font-weight:bold; margin:22px 12px 16px !important; line-height:1.45}
+#app .login-page .login-form {background:#fff; border-radius:22px; margin:0 auto;
+  box-shadow:0 8px 32px #315f9c0d; max-width:450px; width:calc(100% - 40px);
+  padding:20px 20px 22px !important; box-sizing:border-box}
+#app .login-page .login-form h4 {font-weight:500; font-size:16px; color:#435574}
+#app .login-page .login-form input::placeholder {color:#6a7991;opacity:1}
+#app .login-page .x-login-button {border-radius:15px !important; border:none !important;
+  background:linear-gradient(105deg,#397bff,#285ce3) !important; font-weight:600; box-shadow:0 4px 10px #346be624}
+#app .login-page .more-type-box {color:#2459bb !important; margin-top:22px !important}
+@media(max-width:360px){
+  #home .recommends .van-grid[data-wp-layout] {gap:7px}
+  #home .search-bar[data-wp-banner]::before,#home .search-bar[data-wp-banner]::after {left:12px}
+  #home .fixed-head .search-bar[data-wp-banner] {padding-left:6px !important}
+  #home .search-bar[data-wp-banner] > div > .text-white {padding:0 5px !important}
+  #home .recommends [data-wp-layout="devices"] > [data-wp-device] .van-grid-item__content > .text-center {font-size:13px !important}
+}
+@media(max-height:630px){
+  #app .login-page .logo-box{height:100px !important;margin-bottom:0 !important;background-position:50% 23% !important}
+  #app .login-page .title-box{font-size:20px !important;margin:12px auto !important}
+  #app .login-page .login-form{padding:6px 15px 15px !important}
+  #app .login-page .more-type-box{margin-top:12px !important}
+}
+@media(max-height:490px){#app .login-page .logo-box{height:0 !important}}
+@media(max-width:335px){
+  #app .login-page .login-form{width:calc(100% - 22px);padding-left:8px !important;padding-right:8px !important}
+  #home .x-van-grid .van-grid-item__content > .text-center,#halls .recommends .van-grid-item__content > .text-center{font-size:11px !important}
+}
+@media(prefers-reduced-motion:reduce){#home .van-grid-item,#halls .van-grid-item{transition:none}}
